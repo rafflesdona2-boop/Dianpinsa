@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berita Pramuka</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial;
+    }
+
+    body{
+        background:#f4f6fb;
+        color:#333;
+        line-height:1.7;
+    }
+
+    header{
+        background:#1a3a8b;
+        color:white;
+        padding:25px;
+        text-align:center;
+    }
+
+    .container{
+        max-width:900px;
+        margin:auto;
+        background:white;
+        margin-top:20px;
+        padding:20px;
+        border-radius:15px;
+        box-shadow:0 5px 15px rgba(0,0,0,.1);
+    }
+
+    .title{
+        color:#1a3a8b;
+        font-size:26px;
+        font-weight:bold;
+        margin-bottom:10px;
+        line-height:1.4;
+    }
+
+    .meta{
+        color:gray;
+        font-size:13px;
+        margin-bottom:15px;
+    }
+
+    .hero{
+        width:100%;
+        border-radius:15px;
+        margin:15px 0;
+    }
+
+    p{
+        margin-bottom:12px;
+        text-align:justify;
+    }
+
+    .share{
+        margin-top:20px;
+        padding:15px;
+        background:#eef2ff;
+        border-radius:10px;
+    }
+
+    .buttons{
+        margin-top:10px;
+        display:flex;
+        gap:10px;
+        flex-wrap:wrap;
+    }
+
+    button{
+        padding:10px 14px;
+        border:none;
+        background:#1a3a8b;
+        color:white;
+        border-radius:25px;
+        cursor:pointer;
+        transition:.2s;
+    }
+
+    button:hover{
+        transform:scale(1.05);
+        opacity:.9;
+    }
+
+    footer{
+        text-align:center;
+        padding:15px;
+        margin-top:20px;
+        background:#1a3a8b;
+        color:white;
+        width:100%;
+    }
+
+    @media(max-width:600px){
+        .container{
+            margin:10px;
+            padding:15px;
+        }
+
+        .title{
+            font-size:20px;
+        }
+
+        header h2{
+            font-size:20px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Portal Berita Pramuka</h2>
+</header>
+
+<div class="container">
+
+    <div class="title" id="judul">
+        Gladian Pimpinan Sangga Ambalan Prabu Krisna Sukses Digelar di SMAN 6 Kota Madiun
+    </div>
+
+    <div class="meta">
+        Dipublikasikan: 21 Desember 2025 • Penulis: Redaksi Pramuka
+    </div>
+
+    <img src="https://uploads.onecompiler.io/4359cvpkx/435b6yzcb/PRABU%20KRISNA%20(4).png" class="hero" alt="Gladian Pimpinan Sangga">
+
+    <p>
+        <b>Ambalan Prabu Krisna —</b> Ambalan Prabu Krisna Gugus Depan SMAN 6 Kota Madiun sukses menyelenggarakan kegiatan Gladian Pimpinan Sangga (Dianpinsangga) yang berlangsung selama 2 hari 1 malam di lingkungan SMAN 6 Kota Madiun. Kegiatan ini diikuti oleh para Pimpinan Sangga dan Wakil Pimpinan Sangga sebagai bentuk pembekalan dan penguatan kepemimpinan dalam organisasi Pramuka Penegak.
+    </p>
+
+    <p>
+        Selama kegiatan berlangsung, para peserta mendapatkan berbagai materi dan pelatihan yang berkaitan dengan kepemimpinan, manajemen organisasi, kedisiplinan, kepramukaan, serta penguatan karakter. Selain materi di dalam ruangan, peserta juga mengikuti aktivitas luar ruang yang bertujuan menumbuhkan kerja sama tim, jiwa kemandirian, dan rasa tanggung jawab.
+    </p>
+
+    <p>
+        Kegiatan Gladian Pimpinan Sangga ini menjadi salah satu program penting Ambalan Prabu Krisna dalam menyiapkan kader pemimpin muda yang mampu menjalankan peran sebagai penggerak kegiatan di sangga masing-masing. Dengan adanya pelatihan ini, diharapkan para Pimpinan Sangga dapat menjadi teladan, kreatif, dan inovatif dalam mengembangkan kegiatan Pramuka di Ambalan Prabu Krisna.
+    </p>
+
+    <p>
+        Seluruh rangkaian kegiatan berjalan lancar, tertib, dan penuh semangat kekeluargaan. Pada penutupan kegiatan, para peserta menyampaikan kesan positif dan harapan agar kegiatan pembinaan kepemimpinan seperti ini terus dilaksanakan secara berkelanjutan.
+    </p>
+
+    <div class="share">
+        <b>Bagikan artikel ini</b>
+
+        <div class="buttons">
+            <button onclick="shareWA()">WhatsApp</button>
+            <button onclick="shareX()">X (Twitter)</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 Portal Berita Ambalan Prabu Krisna
+</footer>
+
+<script>
+
+const url = window.location.href;
+const title = document.getElementById("judul").innerText;
+
+function shareWA(){
+    const wa = `https://wa.me/?text=${encodeURIComponent(title + " - " + url)}`;
+    window.open(wa, "_blank");
+}
+
+function shareX(){
+    const x = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(url)}`;
+    window.open(x, "_blank");
+}
+
+</script>
+
+</body>
+</html>
